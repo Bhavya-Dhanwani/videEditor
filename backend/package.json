@@ -1,0 +1,12 @@
+{
+  "name": "vide_editor",
+  "version": "1.0.0",
+  "description": "No description available for this ",
+  "license": "ISC",
+  "author": "Mr Bhavya Dhanwani",
+  "type": "module ",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
